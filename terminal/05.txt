@@ -1,0 +1,30 @@
+[Running] python -u "c:\Users\Devansh Kaila\Downloads\Cloud\src\05_train_latency.py"
+Loaded latency data - X: (43530, 4), y: (43530,)
+Trimmed to 43098 samples (removed 0.99% outliers)
+Latency range after trim: min=0.00, max=908.00, mean=36.71
+Class distribution: [12276 17250 13572]
+Latency thresholds saved: 30th=1.00, 70th=33.00
+
+Training XGBoost Classifier on enhanced latency features...
+Training complete.
+
+===== XGBOOST LATENCY CLASSIFICATION METRICS =====
+Accuracy: 62.66%
+
+Classification Report:
+                 precision    recall  f1-score   support
+
+     Low (<30%)       0.64      0.93      0.76      2455
+Medium (30-70%)       0.64      0.50      0.56      3450
+    High (>70%)       0.59      0.51      0.55      2715
+
+       accuracy                           0.63      8620
+      macro avg       0.62      0.65      0.62      8620
+   weighted avg       0.62      0.63      0.61      8620
+
+===========================================================
+
+Model saved to: models\latency_xgb_classifier.pkl
+Scaler saved to: models\latency_scaler.pkl
+
+[Done] exited with code=0 in 12.25 seconds

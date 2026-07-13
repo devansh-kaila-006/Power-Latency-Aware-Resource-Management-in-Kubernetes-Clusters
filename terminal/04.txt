@@ -1,0 +1,4 @@
+Evaluation Metrics
+RMSE: 5.6552 W
+MAE : 4.4953 W
+R2  : 0.9925

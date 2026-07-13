@@ -1,0 +1,22 @@
+PS C:\Users\devan\OneDrive\Desktop\Cloud> & C:/Users/devan/AppData/Local/Microsoft/WindowsApps/python3.13.exe c:/Users/devan/OneDrive/Desktop/Cloud/src/07_evaluate_SAC.py
+2025-12-06 18:15:36.315904: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-12-06 18:15:38.702028: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Loading SAC model and data...
+Loaded VecNormalize.
+
+Detected categorical latency. SLA <= 1 (Low/Medium acceptable)
+
+
+===== SAC — HIGH-EFFICIENCY POWER-LEANING EVALUATION =====
+Samples: 3572
+Avg Power (Base): 65.97 | (SAC): 39.85
+Energy Saved: 39.59%
+Latency Increase: -12.69%
+SLA Violation Rate: 47.59%
+Avg Violation Streak: 10.76 | Max: 335
+SLA–Power Efficiency Index (SPEI): 21.19
+Efficient   :  1218 (34.1%)
+Moderate    :   201 (5.6%)
+High_power  :   453 (12.7%)
+Violation   :  1700 (47.6%)
+===============================================

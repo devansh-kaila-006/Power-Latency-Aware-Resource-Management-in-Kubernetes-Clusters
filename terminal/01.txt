@@ -1,0 +1,111 @@
+[Running] python -u "c:\Users\Devansh Kaila\Downloads\Cloud\src\01_eda.py"
+Found 26 CSV files. Starting EDA...
+
+
+Processing: openb_node_list_all_node
+Summary saved to: EDA\openb_node_list_all_node\openb_node_list_all_node_summary.txt
+EDA completed for openb_node_list_all_node. Output folder: EDA\openb_node_list_all_node
+
+Processing: openb_node_list_gpu_node
+Summary saved to: EDA\openb_node_list_gpu_node\openb_node_list_gpu_node_summary.txt
+EDA completed for openb_node_list_gpu_node. Output folder: EDA\openb_node_list_gpu_node
+
+Processing: openb_pod_list_cpu0
+Summary saved to: EDA\openb_pod_list_cpu0\openb_pod_list_cpu0_summary.txt
+EDA completed for openb_pod_list_cpu0. Output folder: EDA\openb_pod_list_cpu0
+
+Processing: openb_pod_list_cpu037
+Summary saved to: EDA\openb_pod_list_cpu037\openb_pod_list_cpu037_summary.txt
+EDA completed for openb_pod_list_cpu037. Output folder: EDA\openb_pod_list_cpu037
+
+Processing: openb_pod_list_cpu050
+Summary saved to: EDA\openb_pod_list_cpu050\openb_pod_list_cpu050_summary.txt
+EDA completed for openb_pod_list_cpu050. Output folder: EDA\openb_pod_list_cpu050
+
+Processing: openb_pod_list_cpu072
+Summary saved to: EDA\openb_pod_list_cpu072\openb_pod_list_cpu072_summary.txt
+EDA completed for openb_pod_list_cpu072. Output folder: EDA\openb_pod_list_cpu072
+
+Processing: openb_pod_list_cpu100
+Summary saved to: EDA\openb_pod_list_cpu100\openb_pod_list_cpu100_summary.txt
+EDA completed for openb_pod_list_cpu100. Output folder: EDA\openb_pod_list_cpu100
+
+Processing: openb_pod_list_cpu200
+Summary saved to: EDA\openb_pod_list_cpu200\openb_pod_list_cpu200_summary.txt
+EDA completed for openb_pod_list_cpu200. Output folder: EDA\openb_pod_list_cpu200
+
+Processing: openb_pod_list_cpu235
+Summary saved to: EDA\openb_pod_list_cpu235\openb_pod_list_cpu235_summary.txt
+EDA completed for openb_pod_list_cpu235. Output folder: EDA\openb_pod_list_cpu235
+
+Processing: openb_pod_list_cpu250
+Summary saved to: EDA\openb_pod_list_cpu250\openb_pod_list_cpu250_summary.txt
+EDA completed for openb_pod_list_cpu250. Output folder: EDA\openb_pod_list_cpu250
+
+Processing: openb_pod_list_cpu300
+Summary saved to: EDA\openb_pod_list_cpu300\openb_pod_list_cpu300_summary.txt
+EDA completed for openb_pod_list_cpu300. Output folder: EDA\openb_pod_list_cpu300
+
+Processing: openb_pod_list_default
+Summary saved to: EDA\openb_pod_list_default\openb_pod_list_default_summary.txt
+EDA completed for openb_pod_list_default. Output folder: EDA\openb_pod_list_default
+
+Processing: openb_pod_list_gpushare100
+Summary saved to: EDA\openb_pod_list_gpushare100\openb_pod_list_gpushare100_summary.txt
+EDA completed for openb_pod_list_gpushare100. Output folder: EDA\openb_pod_list_gpushare100
+
+Processing: openb_pod_list_gpushare20
+Summary saved to: EDA\openb_pod_list_gpushare20\openb_pod_list_gpushare20_summary.txt
+EDA completed for openb_pod_list_gpushare20. Output folder: EDA\openb_pod_list_gpushare20
+
+Processing: openb_pod_list_gpushare40
+Summary saved to: EDA\openb_pod_list_gpushare40\openb_pod_list_gpushare40_summary.txt
+EDA completed for openb_pod_list_gpushare40. Output folder: EDA\openb_pod_list_gpushare40
+
+Processing: openb_pod_list_gpushare60
+Summary saved to: EDA\openb_pod_list_gpushare60\openb_pod_list_gpushare60_summary.txt
+EDA completed for openb_pod_list_gpushare60. Output folder: EDA\openb_pod_list_gpushare60
+
+Processing: openb_pod_list_gpushare80
+Summary saved to: EDA\openb_pod_list_gpushare80\openb_pod_list_gpushare80_summary.txt
+EDA completed for openb_pod_list_gpushare80. Output folder: EDA\openb_pod_list_gpushare80
+
+Processing: openb_pod_list_gpuspec05
+Summary saved to: EDA\openb_pod_list_gpuspec05\openb_pod_list_gpuspec05_summary.txt
+EDA completed for openb_pod_list_gpuspec05. Output folder: EDA\openb_pod_list_gpuspec05
+
+Processing: openb_pod_list_gpuspec10
+Summary saved to: EDA\openb_pod_list_gpuspec10\openb_pod_list_gpuspec10_summary.txt
+EDA completed for openb_pod_list_gpuspec10. Output folder: EDA\openb_pod_list_gpuspec10
+
+Processing: openb_pod_list_gpuspec20
+Summary saved to: EDA\openb_pod_list_gpuspec20\openb_pod_list_gpuspec20_summary.txt
+EDA completed for openb_pod_list_gpuspec20. Output folder: EDA\openb_pod_list_gpuspec20
+
+Processing: openb_pod_list_gpuspec25
+Summary saved to: EDA\openb_pod_list_gpuspec25\openb_pod_list_gpuspec25_summary.txt
+EDA completed for openb_pod_list_gpuspec25. Output folder: EDA\openb_pod_list_gpuspec25
+
+Processing: openb_pod_list_gpuspec33
+Summary saved to: EDA\openb_pod_list_gpuspec33\openb_pod_list_gpuspec33_summary.txt
+EDA completed for openb_pod_list_gpuspec33. Output folder: EDA\openb_pod_list_gpuspec33
+
+Processing: openb_pod_list_multigpu20
+Summary saved to: EDA\openb_pod_list_multigpu20\openb_pod_list_multigpu20_summary.txt
+EDA completed for openb_pod_list_multigpu20. Output folder: EDA\openb_pod_list_multigpu20
+
+Processing: openb_pod_list_multigpu30
+Summary saved to: EDA\openb_pod_list_multigpu30\openb_pod_list_multigpu30_summary.txt
+EDA completed for openb_pod_list_multigpu30. Output folder: EDA\openb_pod_list_multigpu30
+
+Processing: openb_pod_list_multigpu40
+Summary saved to: EDA\openb_pod_list_multigpu40\openb_pod_list_multigpu40_summary.txt
+EDA completed for openb_pod_list_multigpu40. Output folder: EDA\openb_pod_list_multigpu40
+
+Processing: openb_pod_list_multigpu50
+Summary saved to: EDA\openb_pod_list_multigpu50\openb_pod_list_multigpu50_summary.txt
+EDA completed for openb_pod_list_multigpu50. Output folder: EDA\openb_pod_list_multigpu50
+
+All EDA reports saved in the 'EDA/' directory.
+
+[Done] exited with code=0 in 74.238 seconds

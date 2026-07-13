@@ -1,0 +1,26 @@
+PS C:\Users\devan\OneDrive\Desktop\Cloud> & C:/Users/devan/AppData/Local/Microsoft/WindowsApps/python3.13.exe c:/Users/devan/OneDrive/Desktop/Cloud/src/07_evaluate_TD3.py
+2025-12-06 18:30:38.616638: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`. 
+2025-12-06 18:30:41.403915: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`. 
+Loading TD3 model and data...
+Loaded VecNormalize.
+
+Detected categorical latency. SLA <= 1 (Low/Medium acceptable)
+
+
+===== TD3 — HIGH-EFFICIENCY POWER-LEANING EVALUATION =====
+Samples: 3572
+Avg Power (Base): 65.97 | (TD3): 35.69
+Energy Saved: 45.90%
+Latency Increase: 4.50%
+SLA Violation Rate: 58.03%
+Avg Violation Streak: 14.60 | Max: 354
+SLA–Power Efficiency Index (SPEI): 19.26
+Efficient   :   637 (17.8%)
+Moderate    :   498 (13.9%)
+High_power  :   364 (10.2%)
+Violation   :  2073 (58.0%)
+===============================================
+
+Metrics saved -> models/td3\evaluation_metrics.csv
+TD3 evaluation complete. Plots saved in models/td3\evaluation_plots
+PS C:\Users\devan\OneDrive\Desktop\Cloud>

@@ -1,0 +1,11 @@
+Metric,Value
+Energy Saved (%),25.015698841784978
+Latency Increase (%),-6.208847859108553
+SLA Violation Rate (%),18.701007838745802
+Avg Violation Streak,4.337662337662338
+Max Violation Streak,94
+SLA–Power Efficiency Index (SPEI),20.92324513053365
+efficient,1380
+moderate,952
+high_power,572
+violation,668
